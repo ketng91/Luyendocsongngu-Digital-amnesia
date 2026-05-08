@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Digital amnesia
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Digital amnesia is becoming a serious issue in our world today.</div>
+  <div class="vi">(Chứng mất trí nhớ kỹ thuật số đang trở thành một vấn đề nghiêm trọng trong thế giới ngày nay.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This phenomenon happens when people depend too much on their electronic devices to store information.</div>
+  <div class="vi">(Hiện tượng này xảy ra khi con người phụ thuộc quá nhiều vào các thiết bị điện tử để lưu trữ thông tin.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Many individuals cannot remember their friends' phone numbers or important dates because smartphones keep this data safely.</div>
+  <div class="vi">(Nhiều người không thể nhớ số điện thoại của bạn bè hoặc các ngày quan trọng vì điện thoại thông minh đã lưu giữ những dữ liệu đó.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Instead of using our own brains to remember things, we trust technology to do the work for us.</div>
+  <div class="vi">(Thay vì sử dụng bộ não của chính mình để ghi nhớ, chúng ta tin tưởng công nghệ làm điều đó thay cho mình.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This shift in how we use memory is happening everywhere, affecting both young and old people around the globe.</div>
+  <div class="vi">(Sự thay đổi trong cách sử dụng trí nhớ này đang diễn ra khắp nơi, ảnh hưởng đến cả người trẻ lẫn người lớn tuổi trên toàn thế giới.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The consequences of this growing dependency are quite concerning.</div>
+  <div class="vi">(Hệ quả của sự phụ thuộc ngày càng tăng này khá đáng lo ngại.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">When our devices break down or information gets lost, we suddenly face real problems because essential data disappears.</div>
+  <div class="vi">(Khi thiết bị hỏng hóc hoặc thông tin bị mất, chúng ta lập tức đối mặt với những vấn đề thực sự vì dữ liệu quan trọng biến mất.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">We lose access to crucial information that we should have remembered ourselves.</div>
+  <div class="vi">(Chúng ta mất quyền truy cập vào những thông tin quan trọng lẽ ra bản thân nên tự ghi nhớ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Security also becomes a big worry because people forget their passwords and rely too much on automatic storage features.</div>
+  <div class="vi">(Bảo mật cũng trở thành mối lo lớn vì mọi người quên mật khẩu và phụ thuộc quá nhiều vào các tính năng lưu trữ tự động.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The report from Kaspersky shows that this habit weakens not only our memory but also our protection against cyber threats.</div>
+  <div class="vi">(Báo cáo từ Kaspersky cho thấy thói quen này không chỉ làm suy giảm trí nhớ mà còn làm giảm khả năng bảo vệ chúng ta trước các mối đe dọa mạng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Additionally, both teenagers and adults struggle with this challenge equally.</div>
+  <div class="vi">(Ngoài ra, cả thanh thiếu niên lẫn người trưởng thành đều gặp khó khăn như nhau với vấn đề này.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Nobody is safe from this trend because almost everyone uses mobile devices every day.</div>
+  <div class="vi">(Không ai tránh khỏi xu hướng này vì hầu như mọi người đều sử dụng thiết bị di động mỗi ngày.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Whether you are a student or a professional, you probably depend on your gadget for basic information.</div>
+  <div class="vi">(Dù bạn là học sinh hay người đi làm, có lẽ bạn đều phụ thuộc vào thiết bị của mình để lưu giữ thông tin cơ bản.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This universal issue shows how technology has changed the way our minds work.</div>
+  <div class="vi">(Vấn đề mang tính toàn cầu này cho thấy công nghệ đã thay đổi cách bộ não chúng ta hoạt động.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">We have become comfortable with outsourcing our memory to machines instead of training our brains.</div>
+  <div class="vi">(Chúng ta đã trở nên quen thuộc với việc “giao phó” trí nhớ cho máy móc thay vì rèn luyện bộ não của mình.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">To solve this problem, experts suggest developing better digital habits immediately.</div>
+  <div class="vi">(Để giải quyết vấn đề này, các chuyên gia đề xuất xây dựng thói quen sử dụng công nghệ tốt hơn ngay lập tức.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">People need to improve their cybersecurity awareness and practice safer methods of managing their information.</div>
+  <div class="vi">(Mọi người cần nâng cao nhận thức về an ninh mạng và áp dụng các phương pháp quản lý thông tin an toàn hơn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Instead of relying completely on devices, individuals should make an effort to remember important details.</div>
+  <div class="vi">(Thay vì hoàn toàn phụ thuộc vào thiết bị, mỗi người nên cố gắng ghi nhớ những thông tin quan trọng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">By taking responsibility for their own memory and data protection, users can reduce risks and build healthier relationships with technology.</div>
+  <div class="vi">(Bằng cách chịu trách nhiệm với trí nhớ và việc bảo vệ dữ liệu của chính mình, người dùng có thể giảm rủi ro và xây dựng mối quan hệ lành mạnh hơn với công nghệ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This requires conscious effort and discipline from everyone.</div>
+  <div class="vi">(Điều này đòi hỏi sự nỗ lực có ý thức và tính kỷ luật từ tất cả mọi người.)</div>
+</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
